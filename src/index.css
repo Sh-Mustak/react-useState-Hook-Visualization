@@ -1,0 +1,40 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles for both themes */
+:root {
+  --bg: #0b1020;
+  --text: #dbeafe;
+}
+
+[data-theme="tech"] {
+  --bg: #0b1020;
+  --panel: #071026;
+  --accent: #00f6ff;
+  --text: #e6f7ff;
+}
+
+[data-theme="play"] {
+  --bg: #f8fafc;
+  --panel: #ffffff;
+  --accent: #7dd3fc;
+  --text: #0f172a;
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.panel {
+  background: var(--panel);
+  color: var(--text);
+}
+.btn-accent {
+  background: linear-gradient(90deg, rgba(0,246,255,0.12), rgba(125,211,252,0.08));
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.small-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace; font-size: 0.9rem; }
